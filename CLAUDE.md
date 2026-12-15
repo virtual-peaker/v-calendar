@@ -25,9 +25,8 @@ histories have diverged too far to cherry-pick.
 **Everything below describes the Vue 3 lineage**, which is what this submodule is checked out to.
 If `git rev-parse --abbrev-ref HEAD` says `master`, none of it applies.
 
-This is not hypothetical: the monorepo's root `CLAUDE.md` documented the `master` commands
-(`yarn build` for four library targets, `npm run serve`, `npm run dev`, Jest) against the v3
-checkout for a long time. Every one of those commands fails here.
+The `master` commands (`yarn build` for four library targets, `npm run serve`, `npm run dev`,
+Jest) all fail on this checkout.
 
 ## Commands
 
